@@ -1,0 +1,305 @@
+{
+  "bounds_meters": [
+    -1875.0,
+    -1875.0,
+    1875.0,
+    1875.0
+  ],
+  "dimensions_km": [
+    3.75,
+    3.75
+  ],
+  "chunk_grid": "15x15 (225 tiles @ 250.0m)",
+  "connected_components": 1,
+  "routing_nodes_3d": 8126,
+  "routing_edges_3d": 9080,
+  "total_drivable_road_km": 262.22,
+  "road_km_by_layer": {
+    "-2": 2.1,
+    "-1": 3.19,
+    "0": 240.81,
+    "1": 11.68,
+    "2": 4.44
+  },
+  "max_road_grade_ratio": 0.164,
+  "max_road_slope_degrees": 9.31,
+  "buildings_total": 3350,
+  "water_area_km2": 0.566,
+  "greedy_ground_quads_total": 1377,
+  "greedy_water_quads_total": 883,
+  "tunnel_portal_trench_segments": 176,
+  "named_haihe_bridge_decks": [
+    {
+      "id": 0,
+      "name": "永乐桥",
+      "baseName": "永乐桥",
+      "layer": 1,
+      "centerX": -1126.84,
+      "centerY": 5.5,
+      "centerZ": 1597.88,
+      "acrossX": 0.7525,
+      "acrossZ": 0.6586,
+      "width": 17.6,
+      "span": 634.7,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        1777,
+        1796
+      ]
+    },
+    {
+      "id": 1,
+      "name": "金钢桥(上层)",
+      "baseName": "金钢桥",
+      "layer": 2,
+      "centerX": -713.65,
+      "centerY": 11.5,
+      "centerZ": 1051.21,
+      "acrossX": 0.5185,
+      "acrossZ": 0.855,
+      "width": 21.0,
+      "span": 721.7,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        1699,
+        2286
+      ]
+    },
+    {
+      "id": 2,
+      "name": "金钢桥(下层)",
+      "baseName": "金钢桥",
+      "layer": 1,
+      "centerX": -712.58,
+      "centerY": 4.37,
+      "centerZ": 1053.69,
+      "acrossX": -0.6576,
+      "acrossZ": -0.7534,
+      "width": 17.6,
+      "span": 100.5,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        5983,
+        7521
+      ]
+    },
+    {
+      "id": 3,
+      "name": "狮子林桥",
+      "baseName": "狮子林桥",
+      "layer": 1,
+      "centerX": -464.66,
+      "centerY": 4.22,
+      "centerZ": 770.48,
+      "acrossX": 0.8858,
+      "acrossZ": 0.464,
+      "width": 21.0,
+      "span": 99.2,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        58,
+        353
+      ]
+    },
+    {
+      "id": 4,
+      "name": "金汤桥",
+      "baseName": "金汤桥",
+      "layer": 1,
+      "centerX": -492.14,
+      "centerY": 5.5,
+      "centerZ": 89.04,
+      "acrossX": -0.9792,
+      "acrossZ": 0.2028,
+      "width": 22.5,
+      "span": 108.4,
+      "goodForRoadblock": false,
+      "roadblockNodeIds": [
+        2887,
+        7404,
+        7407
+      ]
+    },
+    {
+      "id": 5,
+      "name": "进步桥",
+      "baseName": "进步桥",
+      "layer": 2,
+      "centerX": -496.9,
+      "centerY": 11.26,
+      "centerZ": -340.0,
+      "acrossX": -0.9995,
+      "acrossZ": -0.0318,
+      "width": 12.0,
+      "span": 297.6,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        5035
+      ]
+    },
+    {
+      "id": 6,
+      "name": "北安桥",
+      "baseName": "北安桥",
+      "layer": 1,
+      "centerX": -427.02,
+      "centerY": 5.5,
+      "centerZ": -732.92,
+      "acrossX": 0.8611,
+      "acrossZ": 0.5084,
+      "width": 16.8,
+      "span": 215.3,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        711,
+        1299
+      ]
+    },
+    {
+      "id": 7,
+      "name": "大沽桥",
+      "baseName": "大沽桥",
+      "layer": 1,
+      "centerX": 250.07,
+      "centerY": 5.5,
+      "centerZ": -994.79,
+      "acrossX": -0.4075,
+      "acrossZ": 0.9132,
+      "width": 17.6,
+      "span": 281.5,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        935,
+        963
+      ]
+    },
+    {
+      "id": 8,
+      "name": "解放桥",
+      "baseName": "解放桥",
+      "layer": 1,
+      "centerX": 558.54,
+      "centerY": 3.91,
+      "centerZ": -810.98,
+      "acrossX": 0.553,
+      "acrossZ": -0.8332,
+      "width": 15.0,
+      "span": 90.9,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        912,
+        8000
+      ]
+    },
+    {
+      "id": 9,
+      "name": "赤峰桥",
+      "baseName": "赤峰桥",
+      "layer": 1,
+      "centerX": 1162.88,
+      "centerY": 5.5,
+      "centerZ": -973.19,
+      "acrossX": -0.7157,
+      "acrossZ": -0.6984,
+      "width": 17.6,
+      "span": 397.6,
+      "goodForRoadblock": true,
+      "roadblockNodeIds": [
+        319,
+        786
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "TianjinEye",
+      "name": "天津之眼",
+      "kind": "ferris_wheel",
+      "x": -1130.37,
+      "y": 0.0,
+      "z": 1596.06,
+      "height": 120.0,
+      "radius": 55.0
+    },
+    {
+      "id": "PorcelainHouse",
+      "name": "瓷房子",
+      "kind": "historic",
+      "x": 217.39,
+      "y": 0.0,
+      "z": -1688.51,
+      "height": 18.0,
+      "radius": 16.0
+    },
+    {
+      "id": "CenturyClock",
+      "name": "世纪钟",
+      "kind": "clock_monument",
+      "x": 493.54,
+      "y": 0.0,
+      "z": -706.4,
+      "height": 38.0,
+      "radius": 14.0
+    },
+    {
+      "id": "DrumTower",
+      "name": "天津鼓楼",
+      "kind": "historic",
+      "x": -1621.3,
+      "y": 0.0,
+      "z": 175.95,
+      "height": 27.0,
+      "radius": 18.0
+    },
+    {
+      "id": "Jinta",
+      "name": "津塔·环球金融中心",
+      "kind": "skyscraper",
+      "x": 244.28,
+      "y": 0.0,
+      "z": -1143.22,
+      "height": 336.9,
+      "radius": 28.0
+    },
+    {
+      "id": "TianjinStation",
+      "name": "天津站",
+      "kind": "station",
+      "x": 836.58,
+      "y": 0.0,
+      "z": -399.12,
+      "height": 32.0,
+      "radius": 60.0
+    },
+    {
+      "id": "Quanyechang",
+      "name": "天津劝业场",
+      "kind": "historic",
+      "x": 73.32,
+      "y": 0.0,
+      "z": -1466.4,
+      "height": 28.0,
+      "radius": 22.0
+    },
+    {
+      "id": "WanghailouChurch",
+      "name": "望海楼天主堂",
+      "kind": "church",
+      "x": -405.93,
+      "y": 0.0,
+      "z": 848.87,
+      "height": 32.0,
+      "radius": 18.0
+    },
+    {
+      "id": "JinwanTower9",
+      "name": "津湾广场9号塔",
+      "kind": "skyscraper",
+      "x": 866.06,
+      "y": 0.0,
+      "z": -1070.75,
+      "height": 300.0,
+      "radius": 26.0
+    }
+  ]
+}
